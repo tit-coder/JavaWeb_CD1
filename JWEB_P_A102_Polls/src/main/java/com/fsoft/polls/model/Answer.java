@@ -1,0 +1,17 @@
+package com.fsoft.polls.model;
+
+public class Answer {
+    private int answerId;
+    private String content;
+
+    public Answer() {}
+    public Answer(int answerId, String content) {
+        this.answerId = answerId;
+        this.content = content;
+    }
+
+    public int getAnswerId() { return answerId; }
+    public void setAnswerId(int answerId) { this.answerId = answerId; }
+    public String getContent() { return content; }
+    public void setContent(String content) { this.content = content; }
+}
